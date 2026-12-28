@@ -122,6 +122,55 @@ Implemented two techniques to analyse the appropriate number of clusters:
 - Income and spending pattern analysis
 - Identification of distinct customer behaviour patterns
 
+## 📊 Results & Visualisations
+
+### 1. Correlation Analysis
+
+Explored relationships between numerical features to understand customer behaviour and spending patterns.
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 2. Principal Component Analysis (PCA)
+
+Applied dimensionality reduction using three principal components, retaining approximately 44.95% of the total variance.
+
+![PCA Projection](images/pca_projection.png)
+
+### 3. Cluster Selection
+
+Evaluated cluster configurations using the Elbow Method (WCSS) and Silhouette Score.
+
+![Cluster Selection](images/cluster_selection.png)
+
+### 4. Clustering Algorithm Comparison
+
+Implemented K-Means and Agglomerative Clustering to identify four customer segments.
+
+| K-Means Clustering | Agglomerative Clustering |
+|---|---|
+| ![K-Means](images/kmeans_clusters.png) | ![Agglomerative](images/agglomerative_clusters.png) |
+
+### 5. Customer Distribution
+
+Analysed the distribution of customers across four clusters.
+
+![Customer Distribution](images/customer_distribution.png)
+
+### 6. Income and Spending Patterns
+
+Explored customer income and spending behaviour across different segments.
+
+![Income and Spending](images/income_spending.png)
+
+### 🔍 Key Insights
+
+- Identified four distinct customer segments.
+- Analysed income and purchasing behaviour.
+- Compared two unsupervised learning algorithms.
+- Explored opportunities for personalised marketing and customer retention.
+
+---
+
 ## 💡 Business Applications
 
 The identified customer segments can support:
